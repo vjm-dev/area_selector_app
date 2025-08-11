@@ -1,0 +1,25 @@
+name: area_selector_app
+description: "App test that consumes area_selector package."
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  area_selector:
+    git:
+      url: https://github.com/vjm-dev/area_selector.git
+      ref: main
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
